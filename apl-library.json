@@ -1,0 +1,20 @@
+{
+  "name": "ydb_sqlglot_plugin",
+  "package": "ydb-sqlglot-plugin",
+  "version": "1.0.0",
+  "title": "مكتبة ydb_sqlglot_plugin — مكتبة ydb_sqlglot للغة APL للغة APL",
+  "description": "مكتبة ydb_sqlglot للغة APL. كلمات عربية للغة APL تلف حزمة ydb_sqlglot.",
+  "entry": "ydb_sqlglot_plugin_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ydb-sqlglot-plugin"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ydb_sqlglot_plugin"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ydb_sqlglot_plugin"
+}
