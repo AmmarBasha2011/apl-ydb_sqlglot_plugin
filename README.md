@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة ydb_sqlglot_plugin للغة APL
 
 مكتبة ydb_sqlglot للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ydb_sqlglot`.
